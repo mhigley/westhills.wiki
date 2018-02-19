@@ -1,2 +1,2 @@
 ## Navigation
-[Intro to Git](Git/introduction.md)
+[Installing Git](Git/install for windows.md)
